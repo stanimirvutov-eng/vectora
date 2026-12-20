@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Станимир Вутов | Stenly</title>
+  <meta name="description" content="Станимир Вутов (Stenly) – електроника, Home Assistant автоматизация, уеб разработки и лични проекти.">
+  <meta name="theme-color" content="#0a0a0f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Станимир Вутов | Stenly">
+  <meta property="og:description" content="Станимир Вутов (Stenly) – електроника, Home Assistant автоматизация, уеб разработки и лични проекти.">
+  <meta property="og:image" content="images/hero-photo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <header class="header" id="site-header">
+    <nav class="nav">
+      <a href="#начало" class="logo" data-i18n="nav.logo">Страницата на Stenly</a>
+      <div class="nav-right">
+        <div class="lang-switcher" role="group" aria-label="Избор на език">
+          <button type="button" class="lang-btn active" data-lang="bg" aria-pressed="true">БГ</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Меню" aria-expanded="false" type="button" data-i18n-aria="aria.menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#начало" data-i18n="nav.home">Начало</a></li>
+        <li><a href="#услуги" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="#проекти" data-i18n="nav.projects">Проекти</a></li>
+        <li><a href="software.html" data-i18n="nav.software">Софтуер</a></li>
+        <li><a href="#галерия" data-i18n="nav.gallery">Галерия</a></li>
+        <li><a href="#блог" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="#контакти" data-i18n="nav.contact">Контакти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="начало" class="hero">
+      <div class="hero-content">
+        <p class="hero-greeting" data-i18n="hero.greeting">Здравейте, аз съм</p>
+        <h1 class="hero-title" data-i18n="hero.title">Станимир Вутов</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">Кратко описание на това с какво се занимавате – например дизайнер, разработчик, консултант.</p>
+        <div class="hero-actions">
+          <a href="#контакти" class="btn btn-primary" data-i18n="hero.cta">Свържете се с мен</a>
+          <a href="#проекти" class="btn btn-ghost" data-i18n="hero.projectsCta">Вижте проектите</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo-wrapper">
+          <img src="images/hero-photo.png" alt="Станимир Вутов" class="hero-photo" width="400" height="400" fetchpriority="high">
+          <div class="hero-shape"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="услуги" class="section services">
+      <div class="container">
+        <h2 class="section-title" data-i18n="services.title">Услуги / Продукти</h2>
+        <p class="section-intro" data-i18n="services.intro">Какво предлагам и как мога да ви помогна.</p>
+        <div class="services-grid">
+          <article class="card reveal">
+            <div class="card-icon">◆</div>
+            <h3 data-i18n="services.service1Title">Услуга 1</h3>
+            <p data-i18n="services.service1Desc">Кратко описание на първата услуга или продукт. Какво включва и каква е ползата за клиента.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">◇</div>
+            <h3 data-i18n="services.service2Title">Услуга 2</h3>
+            <p data-i18n="services.service2Desc">Описание на втората услуга. Можете да добавяте още карти или да промените иконите.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">○</div>
+            <h3 data-i18n="services.service3Title">Услуга 3</h3>
+            <p data-i18n="services.service3Desc">Трета услуга или продукт. Всичко е лесно за редактиране директно в HTML.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="проекти" class="section projects">
+      <div class="container">
+        <h2 class="section-title" data-i18n="projects.title">Проекти</h2>
+        <p class="section-intro" data-i18n="projects.intro">Избрани проекти с кратко описание.</p>
+        <div class="projects-grid">
+          <article class="card project-card reveal" data-project="jbc-t245" tabindex="0" role="button">
+            <div class="card-icon">▣</div>
+            <h3 data-i18n="projects.project1Title">JBC T245</h3>
+            <p data-i18n="projects.project1Desc">Кратко описание на проекта JBC T245. Какво включва и какви са резултатите.</p>
+          </article>
+          <article class="card project-card reveal" data-project="home-assistant-automation" tabindex="0" role="button">
+            <div class="card-icon">▣</div>
+            <h3 data-i18n="projects.haAutomationTitle">Home Assistant Automation</h3>
+            <p data-i18n="projects.haAutomationDesc">Автоматизация с Home Assistant – подпроекти за часовници, сценарии и др.</p>
+          </article>
+          <article class="card project-card reveal" data-project="project3" tabindex="0" role="button">
+            <div class="card-icon">▣</div>
+            <h3 data-i18n="projects.project3Title">Проект 3</h3>
+            <p data-i18n="projects.project3Desc">Кратко описание на третия проект.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="project-modal" id="project-modal" aria-hidden="true" aria-modal="true" role="dialog" aria-labelledby="project-modal-title">
+      <div class="project-modal-backdrop"></div>
+      <div class="project-modal-box">
+        <button type="button" class="project-modal-close" aria-label="Затвори" data-i18n-aria="aria.close">&times;</button>
+        <button type="button" class="project-modal-back" id="project-modal-back" aria-label="Назад" style="display: none;">← <span data-i18n="projects.back">Назад</span></button>
+        <h2 class="project-modal-title" id="project-modal-title"></h2>
+        <p class="project-modal-desc" id="project-modal-desc"></p>
+        <div class="project-modal-subprojects" id="project-modal-subprojects"></div>
+        <div class="project-modal-gallery" id="project-modal-gallery"></div>
+      </div>
+    </div>
+
+    <section id="галерия" class="section gallery">
+      <div class="container">
+        <h2 class="section-title" data-i18n="gallery.title">Галерия</h2>
+        <p class="section-intro" data-i18n="gallery.intro">Снимки от реализирани проекти – JBC T245 и Home Clock.</p>
+        <div class="gallery-filters" role="group" aria-label="Филтър на галерията" data-i18n-aria="gallery.filtersAria">
+          <button type="button" class="gallery-filter is-active" data-filter="all" aria-pressed="true" data-i18n="gallery.filterAll">Всички</button>
+          <button type="button" class="gallery-filter" data-filter="jbc-t245" aria-pressed="false" data-i18n="gallery.filterJbc">JBC T245</button>
+          <button type="button" class="gallery-filter" data-filter="home-clock" aria-pressed="false" data-i18n="gallery.filterClock">Home Clock</button>
+        </div>
+        <div class="gallery-grid" id="gallery-grid">
+          <div class="gallery-item reveal" data-category="jbc-t245" data-index="0" tabindex="0" role="button" aria-label="JBC T245 – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/jbc-t245/20180311_112811.jpg" data-full="images/large/jbc-t245/20180311_112811.jpg" alt="JBC T245" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectName">JBC T245</p>
+          </div>
+          <div class="gallery-item reveal" data-category="jbc-t245" data-index="1" tabindex="0" role="button" aria-label="JBC T245 – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/jbc-t245/20180311_113250.jpg" data-full="images/large/jbc-t245/20180311_113250.jpg" alt="JBC T245" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectName">JBC T245</p>
+          </div>
+          <div class="gallery-item reveal" data-category="jbc-t245" data-index="2" tabindex="0" role="button" aria-label="JBC T245 – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/jbc-t245/20180410_131822.jpg" data-full="images/large/jbc-t245/20180410_131822.jpg" alt="JBC T245" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectName">JBC T245</p>
+          </div>
+          <div class="gallery-item reveal" data-category="jbc-t245" data-index="3" tabindex="0" role="button" aria-label="JBC T245 – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/jbc-t245/20180414_113146.jpg" data-full="images/large/jbc-t245/20180414_113146.jpg" alt="JBC T245" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectName">JBC T245</p>
+          </div>
+          <div class="gallery-item reveal" data-category="jbc-t245" data-index="4" tabindex="0" role="button" aria-label="JBC T245 – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/jbc-t245/20180420_130546.jpg" data-full="images/large/jbc-t245/20180420_130546.jpg" alt="JBC T245" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectName">JBC T245</p>
+          </div>
+          <div class="gallery-item reveal" data-category="jbc-t245" data-index="5" tabindex="0" role="button" aria-label="JBC T245 – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/jbc-t245/20180429_124656.jpg" data-full="images/large/jbc-t245/20180429_124656.jpg" alt="JBC T245" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectName">JBC T245</p>
+          </div>
+          <div class="gallery-item reveal" data-category="jbc-t245" data-index="6" tabindex="0" role="button" aria-label="JBC T245 – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/jbc-t245/20180429_124702.jpg" data-full="images/large/jbc-t245/20180429_124702.jpg" alt="JBC T245" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectName">JBC T245</p>
+          </div>
+          <div class="gallery-item reveal" data-category="jbc-t245" data-index="7" tabindex="0" role="button" aria-label="JBC T245 – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/jbc-t245/20180429_124710.jpg" data-full="images/large/jbc-t245/20180429_124710.jpg" alt="JBC T245" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectName">JBC T245</p>
+          </div>
+          <div class="gallery-item reveal" data-category="jbc-t245" data-index="8" tabindex="0" role="button" aria-label="JBC T245 – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/jbc-t245/20180429_125108.jpg" data-full="images/large/jbc-t245/20180429_125108.jpg" alt="JBC T245" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectName">JBC T245</p>
+          </div>
+          <div class="gallery-item reveal" data-category="jbc-t245" data-index="9" tabindex="0" role="button" aria-label="JBC T245 – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/jbc-t245/20180429_125118.jpg" data-full="images/large/jbc-t245/20180429_125118.jpg" alt="JBC T245" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectName">JBC T245</p>
+          </div>
+          <div class="gallery-item reveal" data-category="jbc-t245" data-index="10" tabindex="0" role="button" aria-label="JBC T245 – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/jbc-t245/20180429_125230.jpg" data-full="images/large/jbc-t245/20180429_125230.jpg" alt="JBC T245" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectName">JBC T245</p>
+          </div>
+          <div class="gallery-item reveal" data-category="home-clock" data-index="11" tabindex="0" role="button" aria-label="Home Clock – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/home-clock/20200522_133721.jpg" data-full="images/large/home-clock/20200522_133721.jpg" alt="Home Clock" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectClock">Home Clock</p>
+          </div>
+          <div class="gallery-item reveal" data-category="home-clock" data-index="12" tabindex="0" role="button" aria-label="Home Clock – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/home-clock/20200522_133727.jpg" data-full="images/large/home-clock/20200522_133727.jpg" alt="Home Clock" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectClock">Home Clock</p>
+          </div>
+          <div class="gallery-item reveal" data-category="home-clock" data-index="13" tabindex="0" role="button" aria-label="Home Clock – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/home-clock/20200522_133741.jpg" data-full="images/large/home-clock/20200522_133741.jpg" alt="Home Clock" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectClock">Home Clock</p>
+          </div>
+          <div class="gallery-item reveal" data-category="home-clock" data-index="14" tabindex="0" role="button" aria-label="Home Clock – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/home-clock/20200527_125552.jpg" data-full="images/large/home-clock/20200527_125552.jpg" alt="Home Clock" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectClock">Home Clock</p>
+          </div>
+          <div class="gallery-item reveal" data-category="home-clock" data-index="15" tabindex="0" role="button" aria-label="Home Clock – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/home-clock/20200527_125600.jpg" data-full="images/large/home-clock/20200527_125600.jpg" alt="Home Clock" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectClock">Home Clock</p>
+          </div>
+          <div class="gallery-item reveal" data-category="home-clock" data-index="16" tabindex="0" role="button" aria-label="Home Clock – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/home-clock/20200527_152058.jpg" data-full="images/large/home-clock/20200527_152058.jpg" alt="Home Clock" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectClock">Home Clock</p>
+          </div>
+          <div class="gallery-item reveal" data-category="home-clock" data-index="17" tabindex="0" role="button" aria-label="Home Clock – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/home-clock/20200527_152104.jpg" data-full="images/large/home-clock/20200527_152104.jpg" alt="Home Clock" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectClock">Home Clock</p>
+          </div>
+          <div class="gallery-item reveal" data-category="home-clock" data-index="18" tabindex="0" role="button" aria-label="Home Clock – отвори снимката">
+            <div class="gallery-image"><img src="images/thumbs/home-clock/20200625_110911.jpg" data-full="images/large/home-clock/20200625_110911.jpg" alt="Home Clock" loading="lazy" decoding="async"></div>
+            <p class="gallery-caption" data-i18n="gallery.projectClock">Home Clock</p>
+          </div>
+        </div>
+        <p class="gallery-empty" id="gallery-empty" hidden data-i18n="gallery.noPhotos">Няма снимки в тази категория.</p>
+        <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Преглед на снимка">
+          <button class="lightbox-close" aria-label="Затвори" data-i18n-aria="aria.close">×</button>
+          <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Предишна снимка" data-i18n-aria="gallery.prev">‹</button>
+          <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Следваща снимка" data-i18n-aria="gallery.next">›</button>
+          <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <p class="lightbox-caption" id="lightbox-caption">JBC T245</p>
+            <p class="lightbox-counter" id="lightbox-counter"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="контакти" class="section contact">
+      <div class="container">
+        <h2 class="section-title" data-i18n="contact.title">Контакти</h2>
+        <p class="section-intro" data-i18n="contact.intro">Свържете се с мен по удобен за вас начин.</p>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p><strong data-i18n="contact.emailLabel">Имейл:</strong> <a href="mailto:stenly_w@abv.bg">stenly_w@abv.bg</a></p>
+            <p><strong data-i18n="contact.phoneLabel">Телефон:</strong> <a href="tel:+359887802852">+359887802852</a></p>
+            <p><strong data-i18n="contact.addressLabel">Адрес:</strong> <span data-i18n="contact.address">София, България</span></p>
+          </div>
+          <form class="contact-form" action="#" method="post">
+            <label for="name" data-i18n="contact.nameLabel">Име</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email" data-i18n="contact.emailFieldLabel">Имейл</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message" data-i18n="contact.messageLabel">Съобщение</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <button type="submit" class="btn btn-primary" data-i18n="contact.submit">Изпрати</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="блог" class="section blog">
+      <div class="container">
+        <h2 class="section-title" data-i18n="blog.title">Блог</h2>
+        <p class="section-intro" data-i18n="blog.intro">Последни публикации и мисли.</p>
+        <div class="blog-grid" id="blog-grid">
+          <!-- Блог постовете ще се генерират от JavaScript -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p data-i18n="footer.copyright">© 2026 Станимир Вутов. Всички права запазени.</p>
+        <div class="visitor-counter footer-counter">
+          <span class="counter-label" data-i18n="hero.visitors">Посетители:</span>
+          <span class="counter-number" id="visitor-count">0</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Към началото" data-i18n-aria="aria.backToTop" title="Към началото">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

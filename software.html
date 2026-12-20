@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Софтуер | Станимир Вутов (Stenly)</title>
+  <meta name="description" content="Безплатен собствен софтуер за Windows – MySecret, MyMIDI и MyMusic (DrumWave).">
+  <meta name="theme-color" content="#0a0a0f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Софтуер | Станимир Вутов (Stenly)">
+  <meta property="og:description" content="Безплатен собствен софтуер за Windows – MySecret, MyMIDI и MyMusic (DrumWave).">
+  <meta property="og:image" content="images/hero-photo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="software-page" data-page="software">
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <header class="header" id="site-header">
+    <nav class="nav">
+      <a href="index.html" class="logo" data-i18n="nav.logo">Страницата на Stenly</a>
+      <div class="nav-right">
+        <div class="lang-switcher" role="group" aria-label="Избор на език">
+          <button type="button" class="lang-btn active" data-lang="bg" aria-pressed="true">БГ</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Меню" aria-expanded="false" type="button" data-i18n-aria="aria.menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html#начало" data-i18n="nav.home">Начало</a></li>
+        <li><a href="index.html#услуги" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="index.html#проекти" data-i18n="nav.projects">Проекти</a></li>
+        <li><a href="software.html" aria-current="page" data-i18n="nav.software">Софтуер</a></li>
+        <li><a href="index.html#галерия" data-i18n="nav.gallery">Галерия</a></li>
+        <li><a href="index.html#блог" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="index.html#контакти" data-i18n="nav.contact">Контакти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section software-hero">
+      <div class="container">
+        <p class="hero-greeting" data-i18n="software.greeting">Собствен софтуер</p>
+        <h1 class="section-title" data-i18n="software.title">Софтуер</h1>
+        <p class="section-intro" data-i18n="software.intro">Избрани програми, които съм разработил за Windows. Безплатни са, работят локално на компютъра и не изпращат данни в интернет.</p>
+        <div class="software-badges">
+          <span class="software-badge"><span aria-hidden="true">▣</span> <span data-i18n="software.badgeCount">3 програми</span></span>
+          <span class="software-badge"><span aria-hidden="true">◆</span> <span data-i18n="software.badgeLocal">100% локално</span></span>
+          <span class="software-badge"><span aria-hidden="true">✦</span> <span data-i18n="software.badgeFree">Безплатно</span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section software-list">
+      <div class="container">
+        <div class="software-grid">
+
+          <article class="card software-card reveal" id="mysecret">
+            <div class="software-card-head">
+              <img class="software-app-icon" src="images/software/mysecret-icon.svg" alt="" width="48" height="48">
+              <div class="software-card-heading">
+                <span class="software-tag" data-i18n="software.secretTag">Личен трезор</span>
+                <h3 class="software-card-title" data-i18n="software.secretTitle">MySecret</h3>
+                <p class="software-subtitle" data-i18n="software.secretSubtitle">Мениджър за пароли и защитени бележки</p>
+              </div>
+            </div>
+            <div class="software-media software-media-icon" aria-hidden="true">
+              <img class="software-stage-icon" src="images/software/mysecret-icon.svg" alt="" width="132" height="132" loading="lazy" decoding="async">
+            </div>
+            <p class="software-desc" data-i18n="software.secretDesc">Локално приложение за съхранение на пароли, потребителски имена, връзки и защитени бележки. Данните се пазят в шифрован файл vault.dat на вашия компютър, защитен с главна парола.</p>
+            <ul class="software-features">
+              <li data-i18n="software.secretF1">Таблица с акаунти: име, връзка, потребител, парола и бележки</li>
+              <li data-i18n="software.secretF2">Отделен раздел „Защитени бележки“</li>
+              <li data-i18n="software.secretF3">Добавяне, редакция, изтриване и подреждане на записите</li>
+              <li data-i18n="software.secretF4">Показване и копиране на паролите в клипборда</li>
+              <li data-i18n="software.secretF5">Смяна на главната парола и автоматичен резервен файл</li>
+              <li data-i18n="software.secretF6">Тъмен интерфейс, работи изцяло офлайн</li>
+            </ul>
+            <div class="software-meta">
+              <span><span data-i18n="software.versionLabel">Версия</span>: <strong data-i18n="software.secretVersion">v3.0</strong></span>
+              <span><span data-i18n="software.sizeLabel">Размер</span>: <strong data-i18n="software.secretSize">17,1 MB</strong></span>
+              <span data-i18n="software.platformWin">Windows 10/11 (x64)</span>
+            </div>
+            <div class="software-download">
+              <a class="btn btn-primary software-btn" href="downloads/MySecret.exe" download>
+                <span aria-hidden="true">↓</span> <span data-i18n="software.downloadLabel">Изтегли</span>
+              </a>
+              <span class="software-file" data-i18n="software.secretFile">MySecret.exe</span>
+            </div>
+          </article>
+
+          <article class="card software-card reveal" id="mymidi">
+            <div class="software-card-head">
+              <img class="software-app-icon" src="images/software/mymidi.png" alt="" width="48" height="48">
+              <div class="software-card-heading">
+                <span class="software-tag" data-i18n="software.midiTag">MIDI инструмент</span>
+                <h3 class="software-card-title" data-i18n="software.midiTitle">MyMIDI</h3>
+                <p class="software-subtitle" data-i18n="software.midiSubtitle">MIDI монитор и изпращач за USB MIDI устройства</p>
+              </div>
+            </div>
+            <div class="software-media software-media-icon" aria-hidden="true">
+              <img class="software-stage-icon software-stage-app" src="images/software/mymidi.png" alt="" width="112" height="112" loading="lazy" decoding="async">
+            </div>
+            <p class="software-desc" data-i18n="software.midiDesc">Самостоятелно приложение за Windows, което показва входящите и изходящите MIDI съобщения в реално време и позволява изпращане на собствени команди. Включва и готови команди за китарните процесори Valeton GP.</p>
+            <ul class="software-features">
+              <li data-i18n="software.midiF1">Избор на MIDI вход и изход и автоматично свързване</li>
+              <li data-i18n="software.midiF2">Журнал с hex байтове и разчетени съобщения (Note, CC, Program Change, Pitch Bend, SysEx)</li>
+              <li data-i18n="software.midiF3">Филтър на входящите съобщения и пауза на журнала</li>
+              <li data-i18n="software.midiF4">Изпращане на базови съобщения, SysEx и сурови hex байтове</li>
+              <li data-i18n="software.midiF5">Бързи заявки: Device Inquiry, GM Reset, All Notes Off и др.</li>
+              <li data-i18n="software.midiF6">Пълен набор команди за Valeton GP, включително Tempo by BPM</li>
+              <li data-i18n="software.midiF7">Интерфейс на български и английски език</li>
+            </ul>
+            <div class="software-meta">
+              <span><span data-i18n="software.versionLabel">Версия</span>: <strong data-i18n="software.midiVersion">v1.3.0</strong></span>
+              <span><span data-i18n="software.sizeLabel">Размер</span>: <strong data-i18n="software.midiSize">45,7 MB</strong></span>
+              <span data-i18n="software.platformWin">Windows 10/11 (x64)</span>
+            </div>
+            <div class="software-download">
+              <a class="btn btn-primary software-btn" href="downloads/MyMIDI.exe" download>
+                <span aria-hidden="true">↓</span> <span data-i18n="software.downloadLabel">Изтегли</span>
+              </a>
+              <span class="software-file" data-i18n="software.midiFile">MyMIDI.exe</span>
+            </div>
+          </article>
+
+          <article class="card software-card reveal" id="mymusic">
+            <div class="software-card-head">
+              <img class="software-app-icon" src="images/software/drumwave-logo.png" alt="" width="48" height="48">
+              <div class="software-card-heading">
+                <span class="software-tag" data-i18n="software.musicTag">Аудио към MIDI</span>
+                <h3 class="software-card-title" data-i18n="software.musicTitle">MyMusic · DrumWave</h3>
+                <p class="software-subtitle" data-i18n="software.musicSubtitle">Превръща песен в MIDI файл с барабани</p>
+              </div>
+            </div>
+            <a class="software-media software-media-shot" href="images/software/drumwave-ui.png" target="_blank" rel="noopener" data-i18n-aria="software.musicShotAria" aria-label="Отвори екранната снимка на DrumWave в нов раздел">
+              <img class="software-shot" src="images/software/drumwave-ui.png" alt="DrumWave" width="1366" height="893" loading="lazy" decoding="async">
+            </a>
+            <p class="software-desc" data-i18n="software.musicDesc">DrumWave (проект MyMusic) превръща аудио файл (WAV или MP3) в MIDI файл с барабани. Програмата открива кик, снеър и хай-хет, показва вълната, темпото и ударите върху времева линия и експортира MIDI файл, готов за всеки DAW или барабанен модул.</p>
+            <ul class="software-features">
+              <li data-i18n="software.musicF1">Зарежда WAV и MP3 файлове (моно и стерео)</li>
+              <li data-i18n="software.musicF2">Открива кик, снеър и затворен хай-хет</li>
+              <li data-i18n="software.musicF3">Вълнова форма, времева линия, тактова решетка и възпроизвеждане</li>
+              <li data-i18n="software.musicF4">Автоматично темпо и фаза, настройки за чувствителност и интервал</li>
+              <li data-i18n="software.musicF5">Квантизиране към 1/16 нота (по избор)</li>
+              <li data-i18n="software.musicF6">Експорт на стандартен MIDI файл (General MIDI, канал 10)</li>
+              <li data-i18n="software.musicF7">Всичко се обработва локално – без интернет</li>
+            </ul>
+            <div class="software-meta">
+              <span><span data-i18n="software.versionLabel">Версия</span>: <strong data-i18n="software.musicVersion">v1.0.0</strong></span>
+              <span><span data-i18n="software.sizeLabel">Размер</span>: <strong data-i18n="software.musicSize">60,1 MB</strong></span>
+              <span data-i18n="software.platformWin">Windows 10/11 (x64)</span>
+            </div>
+            <div class="software-download">
+              <a class="btn btn-primary software-btn" href="downloads/DrumWave.zip" download>
+                <span aria-hidden="true">↓</span> <span data-i18n="software.downloadLabel">Изтегли</span>
+              </a>
+              <span class="software-file" data-i18n="software.musicFile">DrumWave.zip</span>
+            </div>
+          </article>
+
+        </div>
+        <p class="software-footnote" data-i18n="software.footnote">Всички програми са самостоятелни файлове – без инсталация. Свалените файлове се стартират директно на вашия компютър.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p data-i18n="footer.copyright">© 2026 Станимир Вутов. Всички права запазени.</p>
+        <div class="visitor-counter footer-counter">
+          <span class="counter-label" data-i18n="hero.visitors">Посетители:</span>
+          <span class="counter-number" id="visitor-count">0</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Към началото" data-i18n-aria="aria.backToTop" title="Към началото">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

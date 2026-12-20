@@ -1,0 +1,28 @@
+# Защита на конфигурацията (ако не е преместена извън публичната папка)
+<Files "smart-home.config.php">
+  Require all denied
+</Files>
+
+# Данните на семейното дърво (ако са в публичната папка)
+<Files "smart-home-family.json">
+  Require all denied
+</Files>
+
+# Скрити/служебни файлове
+<FilesMatch "^\.(?!well-known)|\.(yaml|yml|log|bak)$">
+  Require all denied
+</FilesMatch>
+
+# Без листинг на директории
+Options -Indexes
+
+# Старото пренасочване smart-home.html -> smart-home.php
+Redirect 301 /smart-home.html /smart-home.php
+
+# Защитни заглавия за всички страници
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
