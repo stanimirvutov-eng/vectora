@@ -316,7 +316,7 @@ body {
 .visitor-counter {
   display: inline-flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 10.75rem;
   padding: 0.75rem 1.25rem;
   background: rgba(20, 20, 32, 0.6);
   border: 1px solid rgba(139, 92, 246, 0.3);
@@ -350,7 +350,7 @@ body {
   text-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
   font-variant-numeric: tabular-nums;
   min-width: 60px;
-  text-align: right;
+  text-align: left;
   display: inline-block;
   animation: pulse 2s ease-in-out infinite;
 }
