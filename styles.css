@@ -1862,7 +1862,7 @@ body {
 .back-to-top {
   position: fixed;
   right: 1.25rem;
-  bottom: 1.25rem;
+  bottom: 10.25rem;
   z-index: 120;
   width: 3rem;
   height: 3rem;
