@@ -8,8 +8,8 @@
   var I18N = {
     bg: {
       common: {
-        pageTitle: 'Умен дом | Stenly',
-        logo: 'Страницата на Stenly',
+        pageTitle: 'Умен дом | VECTORA',
+        logo: 'VECTORA',
         navProjects: 'Проекти',
         navSmartHome: 'Умен дом',
         greeting: 'Лична зона',
@@ -91,8 +91,8 @@
     },
     en: {
       common: {
-        pageTitle: 'Smart Home | Stenly',
-        logo: "Stenly's Page",
+        pageTitle: 'Smart Home | VECTORA',
+        logo: 'VECTORA',
         navProjects: 'Projects',
         navSmartHome: 'Smart Home',
         greeting: 'Private area',

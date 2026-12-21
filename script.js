@@ -6,20 +6,21 @@
   var TRANSLATIONS = {
     bg: {
       meta: {
-        title: 'Станимир Вутов | Stenly',
-        description: 'Станимир Вутов (Stenly) – електроника, Home Assistant автоматизация, уеб разработки и лични проекти.',
-        softwareTitle: 'Софтуер | Станимир Вутов (Stenly)',
+        title: 'VECTORA | Станимир Вутов',
+        description: 'VECTORA – личната страница на Станимир Вутов: музика, програмиране и хардуер.',
+        softwareTitle: 'Софтуер | VECTORA',
         softwareDescription: 'Безплатен собствен софтуер за Windows – MySecret, MyMIDI и MyMusic (DrumWave).'
       },
-      nav: { logo: 'Страницата на Stenly', home: 'Начало', services: 'Услуги', projects: 'Проекти', software: 'Софтуер', gallery: 'Галерия', blog: 'Блог', contact: 'Контакти' },
-      hero: { greeting: 'Здравейте, аз съм', title: 'Станимир Вутов', subtitle: 'Кратко описание на това с какво се занимавате – например дизайнер, разработчик, консултант.', cta: 'Свържете се с мен', projectsCta: 'Вижте проектите', visitors: 'Посетители:' },
+      nav: { logo: 'VECTORA', home: 'Начало', services: 'Услуги', projects: 'Проекти', software: 'Софтуер', gallery: 'Галерия', blog: 'Блог', contact: 'Контакти' },
+      hero: { greeting: 'Здравейте, аз съм', title: 'Станимир Вутов', subtitle: 'Музика за вдъхновение, програмиране за творчество и хардуер за експерименти. Три свята, които съчетават логика, технологии и креативност.', cta: 'Свържете се с мен', projectsCta: 'Вижте проектите', visitors: 'Посетители:' },
       services: { title: 'Услуги / Продукти', intro: 'Какво предлагам и как мога да ви помогна.', service1Title: 'Услуга 1', service1Desc: 'Кратко описание на първата услуга или продукт. Какво включва и каква е ползата за клиента.', service2Title: 'Услуга 2', service2Desc: 'Описание на втората услуга. Можете да добавяте още карти или да промените иконите.', service3Title: 'Услуга 3', service3Desc: 'Трета услуга или продукт. Всичко е лесно за редактиране директно в HTML.' },
-      projects: { title: 'Проекти', intro: 'Избрани проекти с кратко описание.', project1Title: 'JBC T245', project1Desc: 'Кратко описание на проекта JBC T245. Какво включва и какви са резултатите.', haAutomationTitle: 'Home Assistant Automation', haAutomationDesc: 'Автоматизация с Home Assistant – подпроекти за часовници, сценарии и др.', project2Title: 'Проект 2', project2Desc: 'Кратко описание на втория проект. Можете да добавяте още проекти.', project3Title: 'Проект 3', project3Desc: 'Кратко описание на третия проект.', back: 'Назад' },
+      projects: { title: 'Проекти', intro: 'Наличните проекти с кратко описание и снимки.', project1Title: 'JBC T245', project1Desc: 'Проект около дръжката JBC T245 – сглобка, свързване и тестове.', haAutomationTitle: 'Home Assistant Automation', haAutomationDesc: 'Автоматизации с Home Assistant – подпроекти за часовници, сценарии, интеграции и др.', back: 'Назад' },
       gallery: { title: 'Галерия', intro: 'Снимки от реализирани проекти – JBC T245 и Home Clock.', filtersAria: 'Филтър на галерията', filterAll: 'Всички', filterJbc: 'JBC T245', filterClock: 'Home Clock', projectName: 'JBC T245', projectClock: 'Home Clock', project: 'Проект', prev: 'Предишна снимка', next: 'Следваща снимка', noPhotos: 'Няма снимки в тази категория.' },
       blog: { title: 'Блог', intro: 'Последни публикации и мисли.', readMore: 'Прочети повече', date: 'Дата', category: 'Категория', noPosts: 'Все още няма публикации.' },
       contact: { title: 'Контакти', intro: 'Свържете се с мен по удобен за вас начин.', emailLabel: 'Имейл:', phoneLabel: 'Телефон:', addressLabel: 'Адрес:', address: 'София, България', nameLabel: 'Име', emailFieldLabel: 'Имейл', messageLabel: 'Съобщение', submit: 'Изпрати' },
       footer: { copyright: '© 2026 Станимир Вутов. Всички права запазени.' },
       aria: { menu: 'Меню', close: 'Затвори', backToTop: 'Към началото' },
+      youtube: { title: 'YouTube', channelTitle: 'Каналът ми', subscribe: 'Абонирай се', openChannel: 'Всички клипове →', empty: 'Няма заредени клипове.', toggleAria: 'Покажи или скрий клиповете от YouTube', watchAria: 'Гледай в YouTube' },
       formAlert: 'Формата е пример. За реално изпращане добавете backend или услуга като Formspree.',
       software: {
         greeting: 'Собствен софтуер',
@@ -82,20 +83,21 @@
     },
     en: {
       meta: {
-        title: 'Stanimir Vutov | Stenly',
-        description: 'Stanimir Vutov (Stenly) – electronics, Home Assistant automation, web development and personal projects.',
-        softwareTitle: 'Software | Stanimir Vutov (Stenly)',
+        title: 'VECTORA | Stanimir Vutov',
+        description: "VECTORA – Stanimir Vutov's personal site: music, programming and hardware.",
+        softwareTitle: 'Software | VECTORA',
         softwareDescription: 'Free custom software for Windows – MySecret, MyMIDI and MyMusic (DrumWave).'
       },
-      nav: { logo: "Stenly's Page", home: 'Home', services: 'Services', projects: 'Projects', software: 'Software', gallery: 'Gallery', blog: 'Blog', contact: 'Contact' },
-      hero: { greeting: "Hello, I'm", title: 'Stanimir Vutov', subtitle: 'A short description of what you do – e.g. designer, developer, consultant.', cta: 'Get in touch', projectsCta: 'View projects', visitors: 'Visitors:' },
+      nav: { logo: 'VECTORA', home: 'Home', services: 'Services', projects: 'Projects', software: 'Software', gallery: 'Gallery', blog: 'Blog', contact: 'Contact' },
+      hero: { greeting: "Hello, I'm", title: 'Stanimir Vutov', subtitle: 'Music for inspiration, programming for creativity and hardware for experiments. Three worlds that combine logic, technology and creativity.', cta: 'Get in touch', projectsCta: 'View projects', visitors: 'Visitors:' },
       services: { title: 'Services / Products', intro: 'What I offer and how I can help you.', service1Title: 'Service 1', service1Desc: 'Brief description of the first service or product. What it includes and the benefit for the client.', service2Title: 'Service 2', service2Desc: 'Description of the second service. You can add more cards or change the icons.', service3Title: 'Service 3', service3Desc: 'Third service or product. Everything is easy to edit directly in the HTML.' },
-      projects: { title: 'Projects', intro: 'Selected projects with a short description.', project1Title: 'JBC T245', project1Desc: 'Short description of the JBC T245 project. What it includes and the results.', haAutomationTitle: 'Home Assistant Automation', haAutomationDesc: 'Home Assistant automation – sub-projects for clocks, scenarios and more.', project2Title: 'Project 2', project2Desc: 'Short description of the second project. You can add more projects.', project3Title: 'Project 3', project3Desc: 'Short description of the third project.', back: 'Back' },
+      projects: { title: 'Projects', intro: 'The available projects with a short description and photos.', project1Title: 'JBC T245', project1Desc: 'A project built around the JBC T245 handle – assembly, wiring and testing.', haAutomationTitle: 'Home Assistant Automation', haAutomationDesc: 'Home Assistant automations – sub-projects for clocks, scenarios, integrations and more.', back: 'Back' },
       gallery: { title: 'Gallery', intro: 'Photos from completed projects – JBC T245 and Home Clock.', filtersAria: 'Gallery filter', filterAll: 'All', filterJbc: 'JBC T245', filterClock: 'Home Clock', projectName: 'JBC T245', projectClock: 'Home Clock', project: 'Project', prev: 'Previous photo', next: 'Next photo', noPhotos: 'No photos in this category.' },
       blog: { title: 'Blog', intro: 'Latest posts and thoughts.', readMore: 'Read more', date: 'Date', category: 'Category', noPosts: 'No posts yet.' },
       contact: { title: 'Contact', intro: 'Get in touch in any way that suits you.', emailLabel: 'Email:', phoneLabel: 'Phone:', addressLabel: 'Address:', address: 'Sofia, Bulgaria', nameLabel: 'Name', emailFieldLabel: 'Email', messageLabel: 'Message', submit: 'Send' },
       footer: { copyright: '© 2026 Stanimir Vutov. All rights reserved.' },
       aria: { menu: 'Menu', close: 'Close', backToTop: 'Back to top' },
+      youtube: { title: 'YouTube', channelTitle: 'My channel', subscribe: 'Subscribe', openChannel: 'All videos →', empty: 'No videos loaded.', toggleAria: 'Show or hide YouTube videos', watchAria: 'Watch on YouTube' },
       formAlert: 'This form is a demo. For real submission add a backend or a service like Formspree.',
       software: {
         greeting: 'Own software',
@@ -205,8 +207,8 @@
     'jbc-t245': {
       titleBg: 'JBC T245',
       titleEn: 'JBC T245',
-      descBg: 'Кратко описание на проекта JBC T245. Какво включва и какви са резултатите. Тук можете да разширите с допълнителни детайли за проекта – срокове, екип, технологии или резултати.',
-      descEn: 'Short description of the JBC T245 project. What it includes and the results. You can add more details here – timeline, team, technologies or outcomes.',
+      descBg: 'Проект около дръжката JBC T245 – сглобка, свързване и тестове.',
+      descEn: 'A project built around the JBC T245 handle – assembly, wiring and testing.',
       images: [
         'images/jbc-t245/20180311_112811.jpg',
         'images/jbc-t245/20180311_113250.jpg',
@@ -224,8 +226,8 @@
     'home-assistant-automation': {
       titleBg: 'Home Assistant Automation',
       titleEn: 'Home Assistant Automation',
-      descBg: 'Колекция от подпроекти за автоматизация с Home Assistant – часовници, сценарии, интеграции и др.',
-      descEn: 'Collection of sub-projects for Home Assistant automation – clocks, scenarios, integrations and more.',
+      descBg: 'Автоматизации с Home Assistant – подпроекти за часовници, сценарии, интеграции и др.',
+      descEn: 'Home Assistant automations – sub-projects for clocks, scenarios, integrations and more.',
       images: [],
       subProjects: [
         {
@@ -246,22 +248,11 @@
           ]
         }
       ]
-    },
-    'project2': {
-      titleBg: 'Проект 2',
-      titleEn: 'Project 2',
-      descBg: 'Кратко описание на втория проект. Можете да добавяте още проекти и снимки.',
-      descEn: 'Short description of the second project. You can add more projects and images.',
-      images: []
-    },
-    'project3': {
-      titleBg: 'Проект 3',
-      titleEn: 'Project 3',
-      descBg: 'Кратко описание на третия проект.',
-      descEn: 'Short description of the third project.',
-      images: []
     }
   };
+
+  // Проектите се зареждат и от projects.php (всяка папка в images/ с картинки).
+  var DYNAMIC_PROJECTS = [];
 
   function getNested(obj, key) {
     var parts = key.split('.');
@@ -327,6 +318,9 @@
 
     var langGroup = document.querySelector('.lang-switcher');
     if (langGroup) langGroup.setAttribute('aria-label', lang === 'bg' ? 'Избор на език' : 'Language');
+
+    renderDynamicProjects();
+    renderYouTubeList();
   }
 
   function initLangSwitcher() {
@@ -432,16 +426,35 @@
   var navLinks = document.querySelector('.nav-links');
 
   if (navToggle && navLinks) {
-    navToggle.addEventListener('click', function () {
-      var open = navLinks.classList.toggle('is-open');
+    var navBackdrop = document.createElement('div');
+    navBackdrop.className = 'nav-backdrop';
+    navBackdrop.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(navBackdrop);
+
+    var setNavOpen = function (open) {
+      navLinks.classList.toggle('is-open', open);
+      document.body.classList.toggle('nav-open', open);
       navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+
+    navToggle.addEventListener('click', function () {
+      setNavOpen(!navLinks.classList.contains('is-open'));
+    });
+
+    navBackdrop.addEventListener('click', function () {
+      setNavOpen(false);
     });
 
     navLinks.querySelectorAll('a').forEach(function (link) {
       link.addEventListener('click', function () {
-        navLinks.classList.remove('is-open');
-        navToggle.setAttribute('aria-expanded', 'false');
+        setNavOpen(false);
       });
+    });
+
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 1100 && navLinks.classList.contains('is-open')) {
+        setNavOpen(false);
+      }
     });
   }
 
@@ -483,7 +496,7 @@
       projectModalGallery.style.display = 'grid';
       if (data.images && data.images.length > 0) {
         var lightboxItems = data.images.map(function (src) {
-          return { src: largeSrc(src), fallback: src, caption: title, alt: title };
+          return { src: data.rawImages ? src : largeSrc(src), fallback: src, caption: title, alt: title };
         });
         data.images.forEach(function (src) {
           var wrap = document.createElement('button');
@@ -491,7 +504,7 @@
           wrap.className = 'project-modal-photo';
           wrap.setAttribute('aria-label', title);
           var img = document.createElement('img');
-          img.src = thumbSrc(src);
+          img.src = data.rawImages ? src : thumbSrc(src);
           img.alt = title;
           img.loading = 'lazy';
           img.decoding = 'async';
@@ -592,7 +605,7 @@
     }
   }
 
-  document.querySelectorAll('.project-card').forEach(function (card) {
+  function bindProjectCard(card) {
     var id = card.getAttribute('data-project');
     if (!id) return;
     card.addEventListener('click', function () { openProjectModal(id); });
@@ -602,7 +615,69 @@
         openProjectModal(id);
       }
     });
-  });
+  }
+
+  // --- Динамични проекти: всяка папка в images/ с картинки идва от projects.php ---
+  var projectsGrid = document.getElementById('projects-grid');
+
+  function renderDynamicProjects() {
+    if (!projectsGrid) return;
+    Array.prototype.slice.call(projectsGrid.querySelectorAll('.project-card.is-dynamic')).forEach(function (card) {
+      card.parentNode.removeChild(card);
+    });
+    DYNAMIC_PROJECTS.forEach(function (project) {
+      var card = document.createElement('article');
+      card.className = 'card project-card reveal is-dynamic';
+      card.setAttribute('data-project', project.id);
+      card.setAttribute('tabindex', '0');
+      card.setAttribute('role', 'button');
+      var icon = document.createElement('div');
+      icon.className = 'card-icon';
+      icon.textContent = '▣';
+      var h3 = document.createElement('h3');
+      h3.textContent = currentLang === 'bg' ? project.titleBg : project.titleEn;
+      var p = document.createElement('p');
+      p.textContent = currentLang === 'bg' ? project.descBg : project.descEn;
+      card.appendChild(icon);
+      card.appendChild(h3);
+      card.appendChild(p);
+      projectsGrid.appendChild(card);
+      bindProjectCard(card);
+      if (revealObserver) revealObserver.observe(card);
+      else card.classList.add('is-visible');
+    });
+  }
+
+  function loadDynamicProjects() {
+    if (!projectsGrid || typeof fetch !== 'function') return;
+    fetch('projects.php', { headers: { 'Accept': 'application/json' } })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (!data || !Array.isArray(data.projects)) return;
+        DYNAMIC_PROJECTS = [];
+        data.projects.forEach(function (item) {
+          if (!item || typeof item.id !== 'string' || !item.id) return;
+          if (!Array.isArray(item.images) || !item.images.length) return;
+          if (PROJECTS_DATA[item.id]) return;
+          var entry = {
+            id: item.id,
+            titleBg: (typeof item.title === 'string' && item.title) ? item.title : item.id,
+            titleEn: (typeof item.titleEn === 'string' && item.titleEn) ? item.titleEn : ((typeof item.title === 'string' && item.title) ? item.title : item.id),
+            descBg: typeof item.desc === 'string' ? item.desc : '',
+            descEn: typeof item.descEn === 'string' ? item.descEn : (typeof item.desc === 'string' ? item.desc : ''),
+            images: item.images,
+            rawImages: true
+          };
+          PROJECTS_DATA[item.id] = entry;
+          DYNAMIC_PROJECTS.push(entry);
+        });
+        renderDynamicProjects();
+      })
+      .catch(function () { /* без PHP сървър няма динамични проекти */ });
+  }
+
+  document.querySelectorAll('.project-card').forEach(bindProjectCard);
+  loadDynamicProjects();
 
   if (projectModalClose) projectModalClose.addEventListener('click', closeProjectModal);
   if (projectModalBackdrop) projectModalBackdrop.addEventListener('click', closeProjectModal);
@@ -653,6 +728,7 @@
       }
       if (navLinks && navLinks.classList.contains('is-open') && navToggle) {
         navLinks.classList.remove('is-open');
+        document.body.classList.remove('nav-open');
         navToggle.setAttribute('aria-expanded', 'false');
       }
       return;
@@ -923,6 +999,116 @@
     });
   }
 
+  // --- YouTube лента вдясно (десктоп) / падащо меню (мобилни) ---
+  var YOUTUBE_FALLBACK = [
+    { id: 'iphpJdCuN4A', title: 'LES PAUL guitar BUILDING', url: 'https://www.youtube.com/watch?v=iphpJdCuN4A', thumb: 'https://i.ytimg.com/vi/iphpJdCuN4A/hqdefault.jpg' },
+    { id: 'cRrR2oaJlw0', title: 'SCULPFUN S9 Setup', url: 'https://www.youtube.com/watch?v=cRrR2oaJlw0', thumb: 'https://i.ytimg.com/vi/cRrR2oaJlw0/hqdefault.jpg' }
+  ];
+  var YOUTUBE_VIDEOS = YOUTUBE_FALLBACK;
+  var ytRail = document.getElementById('yt-rail');
+  var ytRailList = document.getElementById('yt-rail-list');
+  var ytRailEmpty = document.getElementById('yt-rail-empty');
+  var ytRailToggle = document.getElementById('yt-rail-toggle');
+  var YT_DESKTOP_QUERY = window.matchMedia ? window.matchMedia('(min-width: 1200px)') : null;
+
+  function isYtDesktop() {
+    return !!(YT_DESKTOP_QUERY && YT_DESKTOP_QUERY.matches);
+  }
+
+  function renderYouTubeList() {
+    if (!ytRailList) return;
+    ytRailList.innerHTML = '';
+    var videos = Array.isArray(YOUTUBE_VIDEOS) ? YOUTUBE_VIDEOS : [];
+    var ytText = (TRANSLATIONS[currentLang] && TRANSLATIONS[currentLang].youtube) ? TRANSLATIONS[currentLang].youtube : null;
+    var watchLabel = ytText ? ytText.watchAria : '';
+
+    videos.forEach(function (video) {
+      if (!video || !video.id) return;
+      var li = document.createElement('li');
+      li.className = 'yt-rail-item';
+      var a = document.createElement('a');
+      a.className = 'yt-video';
+      a.href = video.url || ('https://www.youtube.com/watch?v=' + encodeURIComponent(video.id));
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      if (watchLabel) a.setAttribute('aria-label', watchLabel + ': ' + (video.title || ''));
+      var thumbWrap = document.createElement('span');
+      thumbWrap.className = 'yt-video-thumb';
+      var img = document.createElement('img');
+      img.src = video.thumb || ('https://i.ytimg.com/vi/' + encodeURIComponent(video.id) + '/hqdefault.jpg');
+      img.alt = '';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.width = 320;
+      img.height = 180;
+      img.addEventListener('error', function () {
+        if (this.getAttribute('data-fb')) return;
+        this.setAttribute('data-fb', '1');
+        this.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(video.id) + '/hqdefault.jpg';
+      });
+      var play = document.createElement('span');
+      play.className = 'yt-video-play';
+      play.setAttribute('aria-hidden', 'true');
+      play.textContent = '▶';
+      thumbWrap.appendChild(img);
+      thumbWrap.appendChild(play);
+      var title = document.createElement('span');
+      title.className = 'yt-video-title';
+      title.textContent = video.title || video.id;
+      a.appendChild(thumbWrap);
+      a.appendChild(title);
+      li.appendChild(a);
+      ytRailList.appendChild(li);
+    });
+
+    if (ytRailEmpty) ytRailEmpty.hidden = videos.length > 0;
+  }
+
+  function setYtRailOpen(open) {
+    if (!ytRail || !ytRailToggle) return;
+    ytRail.classList.toggle('is-open', open);
+    ytRailToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+
+  function syncYtRailMode() {
+    if (!ytRail || !ytRailToggle) return;
+    if (isYtDesktop()) {
+      ytRail.classList.add('is-open');
+      ytRailToggle.setAttribute('aria-expanded', 'true');
+      ytRailToggle.setAttribute('tabindex', '-1');
+    } else {
+      ytRailToggle.setAttribute('tabindex', '0');
+      setYtRailOpen(false);
+    }
+  }
+
+  if (ytRailToggle && ytRail) {
+    ytRailToggle.addEventListener('click', function () {
+      if (isYtDesktop()) return;
+      setYtRailOpen(!ytRail.classList.contains('is-open'));
+    });
+    if (YT_DESKTOP_QUERY) {
+      if (typeof YT_DESKTOP_QUERY.addEventListener === 'function') {
+        YT_DESKTOP_QUERY.addEventListener('change', syncYtRailMode);
+      } else if (typeof YT_DESKTOP_QUERY.addListener === 'function') {
+        YT_DESKTOP_QUERY.addListener(syncYtRailMode);
+      }
+    }
+    syncYtRailMode();
+  }
+
+  function loadYouTubeFeed() {
+    if (!ytRailList || typeof fetch !== 'function') return;
+    fetch('youtube-feed.php', { headers: { 'Accept': 'application/json' } })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (!data || !Array.isArray(data.videos) || !data.videos.length) return;
+        YOUTUBE_VIDEOS = data.videos;
+        renderYouTubeList();
+      })
+      .catch(function () { /* остава вграденият списък */ });
+  }
+
   // --- Скрол ефекти: прогрес, активна навигация, header, back-to-top ---
   var scrollProgressEl = document.getElementById('scroll-progress');
   var headerEl = document.getElementById('site-header');
@@ -999,6 +1185,7 @@
     initLangSwitcher();
     initVisitorCounter();
     initBlog();
+    loadYouTubeFeed();
     onScroll();
   }
 

@@ -2,26 +2,27 @@
 <html lang="bg">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Софтуер | Станимир Вутов (Stenly)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Софтуер | VECTORA</title>
   <meta name="description" content="Безплатен собствен софтуер за Windows – MySecret, MyMIDI и MyMusic (DrumWave).">
   <meta name="theme-color" content="#0a0a0f">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Софтуер | Станимир Вутов (Stenly)">
+  <meta property="og:site_name" content="VECTORA">
+  <meta property="og:title" content="Софтуер | VECTORA">
   <meta property="og:description" content="Безплатен собствен софтуер за Windows – MySecret, MyMIDI и MyMusic (DrumWave).">
   <meta property="og:image" content="images/hero-photo.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body class="software-page" data-page="software">
+<body class="software-page has-yt-rail" data-page="software">
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   <header class="header" id="site-header">
     <nav class="nav">
-      <a href="index.html" class="logo" data-i18n="nav.logo">Страницата на Stenly</a>
+      <a href="index.html" class="logo" data-i18n="nav.logo">VECTORA</a>
       <div class="nav-right">
         <div class="lang-switcher" role="group" aria-label="Избор на език">
           <button type="button" class="lang-btn active" data-lang="bg" aria-pressed="true">БГ</button>
@@ -33,11 +34,8 @@
       </div>
       <ul class="nav-links">
         <li><a href="index.html#начало" data-i18n="nav.home">Начало</a></li>
-        <li><a href="index.html#услуги" data-i18n="nav.services">Услуги</a></li>
         <li><a href="index.html#проекти" data-i18n="nav.projects">Проекти</a></li>
         <li><a href="software.html" aria-current="page" data-i18n="nav.software">Софтуер</a></li>
-        <li><a href="index.html#галерия" data-i18n="nav.gallery">Галерия</a></li>
-        <li><a href="index.html#блог" data-i18n="nav.blog">Блог</a></li>
         <li><a href="index.html#контакти" data-i18n="nav.contact">Контакти</a></li>
       </ul>
     </nav>
@@ -169,6 +167,22 @@
         <p class="software-footnote" data-i18n="software.footnote">Всички програми са самостоятелни файлове – без инсталация. Свалените файлове се стартират директно на вашия компютър.</p>
       </div>
     </section>
+    <aside class="yt-rail" id="yt-rail" aria-label="YouTube">
+      <button type="button" class="yt-rail-toggle" id="yt-rail-toggle" aria-expanded="false" aria-controls="yt-rail-body" data-i18n-aria="youtube.toggleAria">
+        <span class="yt-icon" aria-hidden="true">▶</span>
+        <span class="yt-rail-toggle-text" data-i18n="youtube.title">YouTube</span>
+        <span class="yt-chevron" aria-hidden="true">▾</span>
+      </button>
+      <div class="yt-rail-body" id="yt-rail-body">
+        <div class="yt-rail-head">
+          <span class="yt-rail-brand"><span class="yt-icon" aria-hidden="true">▶</span><span data-i18n="youtube.channelTitle">Каналът ми</span></span>
+          <a class="yt-rail-channel" href="https://www.youtube.com/@StenlyTest" target="_blank" rel="noopener noreferrer" data-i18n="youtube.subscribe">Абонирай се</a>
+        </div>
+        <ul class="yt-rail-list" id="yt-rail-list"></ul>
+        <p class="yt-rail-empty" id="yt-rail-empty" hidden data-i18n="youtube.empty">Няма заредени клипове.</p>
+        <a class="yt-rail-all" href="https://www.youtube.com/@StenlyTest" target="_blank" rel="noopener noreferrer" data-i18n="youtube.openChannel">Всички клипове →</a>
+      </div>
+    </aside>
   </main>
 
   <footer class="footer">

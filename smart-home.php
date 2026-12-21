@@ -252,21 +252,21 @@ $csrfToken = $_SESSION['csrf_token'];
 <html lang="bg">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#0a0a0f">
-  <title>Умен дом | Stenly</title>
+  <title>Умен дом | VECTORA</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="family-tree.css">
 </head>
 <body class="smart-home-page">
   <header class="header">
     <nav class="nav">
-      <a href="index.html" class="logo" data-i18n="common.logo">Страницата на Stenly</a>
+      <a href="index.html" class="logo" data-i18n="common.logo">VECTORA</a>
       <div class="nav-right">
         <div class="lang-switcher" role="group" aria-label="Избор на език">
           <button type="button" class="lang-btn active" data-lang="bg" aria-pressed="true">БГ</button>
