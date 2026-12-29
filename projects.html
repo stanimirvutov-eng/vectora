@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Проекти | VECTORA</title>
+  <meta name="description" content="Проекти на Stanimir Vutov — музика, програмиране, електроника и хардуер.">
+  <meta name="theme-color" content="#0a0a0f">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VECTORA">
+  <meta property="og:title" content="Проекти | VECTORA">
+  <meta property="og:description" content="Проекти на Stanimir Vutov — музика, програмиране, електроника и хардуер.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="projects.css">
+</head>
+<body class="projects-page">
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <header class="header" id="site-header">
+    <nav class="nav">
+      <a href="index.html" class="logo" data-i18n="nav.logo">VECTORA</a>
+      <div class="nav-right">
+        <div class="lang-switcher" role="group" aria-label="Избор на език">
+          <button type="button" class="lang-btn active" data-lang="bg" aria-pressed="true">БГ</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Меню" aria-expanded="false" type="button">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.home">Начало</a></li>
+        <li><a href="projects.html" aria-current="page" data-i18n="nav.projects">Проекти</a></li>
+        <li><a href="software.html" data-i18n="nav.software">Софтуер</a></li>
+        <li><a href="index.html#контакти" data-i18n="nav.contact">Контакти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="projects-hero">
+      <div class="container">
+        <p class="hero-greeting" data-i18n="projectsPage.eyebrow">Лични разработки</p>
+        <h1 class="section-title" data-i18n="projectsPage.title">Проекти</h1>
+        <p class="section-intro" data-i18n="projectsPage.intro">Снимки, описание и материали от реализирани и активни проекти.</p>
+      </div>
+    </section>
+
+    <section class="projects-library">
+      <div class="container">
+        <div id="projects-list" class="projects-list" aria-live="polite"></div>
+        <p id="projects-empty" class="projects-empty" hidden data-i18n="projectsPage.empty">Все още няма проекти в папка Proekts.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p>Stanimir Vutov · <a href="mailto:Stenly_W@abv.bg">Stenly_W@abv.bg</a></p>
+        <p>VECTORA · v1.1.1 · <a href="https://stanimirvutov-eng.github.io/vectora/index.html" target="_blank" rel="noopener noreferrer">VECTORA сайт</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Към началото" title="Към началото">↑</button>
+  <script src="projects-manifest.js?v=v1.1.1"></script>
+  <script src="script.js?v=v1.1.1"></script>
+  <script src="projects.js?v=v1.1.1"></script>
+</body>
+</html>

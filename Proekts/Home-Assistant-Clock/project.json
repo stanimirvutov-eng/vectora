@@ -1,0 +1,14 @@
+{
+  "title": "Home Assistant Clock",
+  "titleEn": "Home Assistant Clock",
+  "description": "Автоматизации с Home Assistant — часовници, сценарии, интеграции и персонализирани решения за дома.",
+  "descriptionEn": "Home Assistant automations — clocks, scenarios, integrations and custom smart-home solutions.",
+  "author": "Stanimir Vutov",
+  "email": "Stenly_W@abv.bg",
+  "website": "VECTORA — https://stanimirvutov-eng.github.io/vectora/index.html",
+  "version": "v1.1.0",
+  "date": "2026",
+  "tags": ["Home Assistant", "Автоматизация", "IoT", "Хардуер"],
+  "tagsEn": ["Home Assistant", "Automation", "IoT", "Hardware"],
+  "links": []
+}
