@@ -30,10 +30,17 @@
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
 </IfModule>
 
+AddType audio/wav .wav
+AddType audio/x-wav .wav
+AddType audio/mpeg .mp3
+
 # Кеширане на изображенията (thumbnails/large се обновяват рядко)
 <IfModule mod_expires.c>
   ExpiresActive On
   ExpiresByType image/jpeg "access plus 30 days"
   ExpiresByType image/png "access plus 30 days"
-  ExpiresByType image/svg+xml "access plus 30 days"
+  # Кеширане на медийни файлове и правилен MIME за WAV.
+  ExpiresByType audio/wav "access plus 30 days"
+  ExpiresByType audio/x-wav "access plus 30 days"
+  ExpiresByType audio/mpeg "access plus 30 days"
 </IfModule>

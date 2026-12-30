@@ -226,11 +226,30 @@
         project.audio.forEach(function (src) {
           var wrap = el('div');
           var audio = el('audio');
-          audio.src = src;
           audio.controls = true;
-          audio.preload = 'none';
+          audio.preload = 'metadata';
+          audio.setAttribute('playsinline', '');
+          var source = document.createElement('source');
+          source.src = src;
+          source.type = src.toLowerCase().endsWith('.wav') ? 'audio/wav' : 'application/octet-stream';
+          audio.appendChild(source);
           wrap.appendChild(audio);
-          wrap.appendChild(el('div', 'project-media-name', fileName(src)));
+          var nameRow = el('div', 'project-media-name');
+          nameRow.textContent = fileName(src);
+          var error = el('span', 'project-media-error');
+          error.textContent = lang === 'bg' ? ' — браузърът не успя да зареди WAV файла.' : ' — the browser could not load this WAV file.';
+          error.hidden = true;
+          var link = el('a', 'project-audio-download', lang === 'bg' ? 'Изтегли WAV' : 'Download WAV');
+          link.href = src;
+          link.download = fileName(src);
+          link.hidden = true;
+          nameRow.appendChild(error);
+          nameRow.appendChild(link);
+          wrap.appendChild(nameRow);
+          audio.addEventListener('error', function () {
+            error.hidden = false;
+            link.hidden = false;
+          });
           audioList.appendChild(wrap);
         });
         body.appendChild(audioList);

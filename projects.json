@@ -34,7 +34,9 @@
         "Proekts/Big Muff Pi/Images/PCB_2.jpg",
         "Proekts/Big Muff Pi/Images/PCB_3.jpg"
       ],
-      "audio": [],
+      "audio": [
+        "Proekts/Big Muff Pi/Sounds/Big Muff.wav"
+      ],
       "videos": []
     },
     {
@@ -145,7 +147,9 @@
         "Proekts/OverDrive Boss SD-1/Images/PCB_1.jpg",
         "Proekts/OverDrive Boss SD-1/Images/Schematic.jpg"
       ],
-      "audio": [],
+      "audio": [
+        "Proekts/OverDrive Boss SD-1/Sounds/SD-1.wav"
+      ],
       "videos": []
     },
     {
@@ -182,7 +186,9 @@
         "Proekts/Sonic Distortion SD9M Ibanez/Images/PCB_3.jpg",
         "Proekts/Sonic Distortion SD9M Ibanez/Images/Schematic.jpg"
       ],
-      "audio": [],
+      "audio": [
+        "Proekts/Sonic Distortion SD9M Ibanez/Sounds/Sonic.wav"
+      ],
       "videos": []
     }
   ]

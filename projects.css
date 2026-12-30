@@ -188,3 +188,9 @@
   .project-detail-body { padding: 0.5rem 0.25rem 0.25rem; }
   .project-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* WAV/audio fallback */
+.project-media-error { color: #fca5a5; }
+.project-audio-download { display: inline-flex; margin-left: 0.6rem; color: var(--color-accent-hover); text-decoration: underline; }
+.project-audio-download[hidden], .project-media-error[hidden] { display: none; }
+

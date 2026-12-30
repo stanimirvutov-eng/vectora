@@ -62,16 +62,20 @@ if BASE.is_dir():
         description_en = str(info.get("descriptionEn") or description)
 
         images_folder = find_folder(folder, ["Images", "Snimki", "images", "snimki", "Media", "Files", "media", "files"])
+        # WAV и аудио файлове са в папка Sounds, Zvutsi или Media.
         audio_folder = find_folder(folder, ["Audio", "Zvutsi", "audio", "zvutsi", "Sounds", "sounds"])
         videos_folder = find_folder(folder, ["Videos", "Filmi", "video", "videos", "filmi"])
 
         media_folder = find_folder(folder, ["Media", "media"])
         images = collect(images_folder, IMAGE_EXTS)
+        # Рекурсивно намери аудио навсякъде в проекта, включително папки Sounds/Zvutsi/Media.
         audio = collect(audio_folder, AUDIO_EXTS)
-        videos = collect(videos_folder, VIDEO_EXTS)
+        if not audio:
+            audio = collect(folder, AUDIO_EXTS)
         if not audio_folder and media_folder:
             audio = collect(media_folder, AUDIO_EXTS)
-        if not videos_folder and media_folder:
+        videos = collect(videos_folder, VIDEO_EXTS)
+        if not videos and media_folder:
             videos = collect(media_folder, VIDEO_EXTS)
 
         projects.append({
