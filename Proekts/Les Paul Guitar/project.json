@@ -1,0 +1,14 @@
+{
+  "title": "Les Paul Guitar",
+  "titleEn": "Les Paul Guitar",
+  "description": "Проект около дръжката за запояване JBC T245 — сглобка, свързване, диагностика и тестове.",
+  "descriptionEn": "A project around the JBC T245 soldering handle — assembly, wiring, diagnostics and testing.",
+  "author": "Stanimir Vutov",
+  "email": "Stenly_W@abv.bg",
+  "website": "VECTORA — https://stanimirvutov-eng.github.io/vectora/index.html",
+  "version": "v1.1.0",
+  "date": "2026",
+  "tags": ["Електроника", "JBC", "Запояване", "Хардуер"],
+  "tagsEn": ["Electronics", "JBC", "Soldering", "Hardware"],
+  "links": []
+}
