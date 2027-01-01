@@ -1,0 +1,36 @@
+{
+  "title": "MySecret",
+  "titleEn": "MySecret",
+  "tag": "Личен трезор",
+  "tagEn": "Personal vault",
+  "subtitle": "Мениджър за лични данни и защитени бележки",
+  "subtitleEn": "Personal data and secure notes manager",
+  "description": "Локално приложение за организиране и защита на лични данни, потребителски имена, връзки и бележки. Данните се обработват само на компютъра.",
+  "descriptionEn": "A local app for organizing and protecting personal data, usernames, links and notes. Data is handled only on the computer.",
+  "author": "Stanimir Vutov",
+  "email": "Stenly_W@abv.bg",
+  "website": "VECTORA — https://stanimirvutov-eng.github.io/vectora/index.html",
+  "version": "v3.0",
+  "platform": "Windows 10/11 (x64)",
+  "license": "Безплатно",
+  "licenseEn": "Free",
+  "icon": "MySecret.exe",
+  "exe": "MySecret.exe",
+  "preview": "Preview/Logo.png",
+  "features": [
+    "Таблица с лични записи",
+    "Отделен раздел за защитени бележки",
+    "Добавяне, редакция, изтриване и подреждане",
+    "Копиране на данни в клипборда",
+    "Смяна на главната парола",
+    "Работи офлайн"
+  ],
+  "featuresEn": [
+    "Personal records table",
+    "Dedicated secure notes section",
+    "Add, edit, delete and reorder records",
+    "Copy data to the clipboard",
+    "Change the master password",
+    "Works completely offline"
+  ]
+}

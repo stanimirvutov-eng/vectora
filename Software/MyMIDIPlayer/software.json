@@ -1,0 +1,21 @@
+{
+  "title": "MyMIDIPlayer",
+  "titleEn": "MyMIDIPlayer",
+  "tag": "MIDI плеър и клавиатура",
+  "tagEn": "MIDI player and keyboard",
+  "subtitle": "Виртуален MIDI инструмент",
+  "subtitleEn": "Virtual MIDI instrument",
+  "description": "Приложение за свирене чрез USB MIDI устройства и виртуална пиано клавиатура с контрол на инструмент, тон и затихване.",
+  "descriptionEn": "An app for playing through USB MIDI devices and a virtual piano keyboard with instrument, tuning and release controls.",
+  "author": "Stanimir Vutov",
+  "email": "Stenly_W@abv.bg",
+  "website": "VECTORA — https://stanimirvutov-eng.github.io/vectora/index.html",
+  "version": "v1.7.1",
+  "platform": "Windows 10/11 (x64)",
+  "license": "Безплатно",
+  "licenseEn": "Free",
+  "exe": "MyMIDIPlayer.exe",
+  "preview": "Preview/Logo.png",
+  "features": ["Виртуална пиано клавиатура", "Избор и свързване с USB MIDI", "Избор на инструмент", "Контрол на тон и затихване", "WAV библиотека", "Български и английски интерфейс"],
+  "featuresEn": ["Virtual piano keyboard", "Choose and connect USB MIDI", "Instrument selection", "Tuning and release controls", "WAV library", "Bulgarian and English interface"]
+}

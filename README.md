@@ -35,7 +35,7 @@
   "author": "Stanimir Vutov",
   "email": "Stenly_W@abv.bg",
   "website": "VECTORA — https://stanimirvutov-eng.github.io/vectora/index.html",
-  "version": "v1.1.1",
+  "version": "v1.3.0",
   "date": "2026",
   "tags": ["Хардуер", "Електроника"],
   "tagsEn": ["Hardware", "Electronics"],

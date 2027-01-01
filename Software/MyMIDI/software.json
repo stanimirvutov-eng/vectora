@@ -1,0 +1,21 @@
+{
+  "title": "MyMIDI Terminal",
+  "titleEn": "MyMIDI Terminal",
+  "tag": "MIDI инструмент",
+  "tagEn": "MIDI tool",
+  "subtitle": "MIDI монитор и изпращач за USB MIDI устройства",
+  "subtitleEn": "MIDI monitor and sender for USB MIDI devices",
+  "description": "Самостоятелно приложение за Windows за входящи и изходящи MIDI съобщения в реално време, филтриране и изпращане на команди.",
+  "descriptionEn": "A standalone Windows app for incoming and outgoing MIDI messages in real time, filtering and sending commands.",
+  "author": "Stanimir Vutov",
+  "email": "Stenly_W@abv.bg",
+  "website": "VECTORA — https://stanimirvutov-eng.github.io/vectora/index.html",
+  "version": "v1.3.0",
+  "platform": "Windows 10/11 (x64)",
+  "license": "Безплатно",
+  "licenseEn": "Free",
+  "exe": "MyMIDI.exe",
+  "preview": "Preview/main.png",
+  "features": ["Избор на MIDI вход и изход", "Журнал с hex байтове и разчетени съобщения", "Филтър на входящите съобщения", "SysEx и сурови hex команди", "Valeton GP команди", "Български и английски интерфейс"],
+  "featuresEn": ["Choose MIDI input and output", "Log with hex bytes and decoded messages", "Filter incoming messages", "SysEx and raw hex commands", "Valeton GP commands", "Bulgarian and English interface"]
+}

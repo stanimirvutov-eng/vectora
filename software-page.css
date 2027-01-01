@@ -1,0 +1,135 @@
+/* Софтуер: хоризонтални карти като страницата Проекти */
+.software-page { min-height: 100vh; }
+.software-library { padding: 2.5rem 1.5rem 5.5rem; }
+.software-list-grid { display: grid; gap: 2rem; }
+.software-empty { text-align: center; color: var(--color-text-muted); }
+
+.software-detail {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.65fr) minmax(0, 1.35fr);
+  gap: 1.5rem;
+  background: rgba(20, 20, 32, 0.82);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-card);
+}
+
+.software-detail-cover {
+  min-height: 280px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 30% 25%, rgba(59, 130, 246, 0.22), transparent 45%),
+    radial-gradient(circle at 70% 75%, rgba(236, 72, 153, 0.16), transparent 45%),
+    #0c0c16;
+}
+
+.software-detail-preview {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  display: block;
+  object-fit: contain;
+}
+
+.software-detail-icon {
+  width: 138px;
+  height: 138px;
+  display: grid;
+  place-items: center;
+  border-radius: 32px;
+  font-family: 'Space Grotesk', 'DM Sans', sans-serif;
+  font-size: 4.25rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, var(--color-neon-blue), var(--color-neon-purple), var(--color-neon-pink));
+  box-shadow: 0 16px 44px rgba(139, 92, 246, 0.38);
+}
+
+.software-detail-body { min-width: 0; padding: 0.35rem 0.25rem; }
+.software-detail-tag {
+  margin: 0 0 0.35rem;
+  color: var(--color-neon-purple);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+.software-detail-title {
+  margin: 0 0 0.35rem;
+  font-family: 'Space Grotesk', 'DM Sans', sans-serif;
+  font-size: clamp(1.45rem, 3vw, 2.1rem);
+  line-height: 1.15;
+}
+.software-detail-subtitle {
+  margin: 0 0 0.65rem;
+  color: var(--color-text);
+  font-weight: 500;
+}
+.software-detail-description {
+  margin: 0 0 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+}
+
+.software-detail-meta,
+.software-detail-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+.software-detail-meta li,
+.software-detail-features li {
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.32rem 0.65rem;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  background: rgba(139, 92, 246, 0.08);
+  border: 1px solid rgba(139, 92, 246, 0.22);
+  border-radius: 999px;
+}
+.software-detail-features li { border-radius: var(--radius); }
+
+.software-detail-media-title {
+  margin: 1.25rem 0 0.65rem;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-text-muted);
+}
+
+.software-detail-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+.software-detail-download { display: inline-flex; }
+.software-detail-file {
+  color: var(--color-text-muted);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 900px) {
+  .software-detail { grid-template-columns: 1fr; }
+  .software-detail-cover { min-height: 220px; }
+}
+
+@media (max-width: 600px) {
+  .software-library { padding: 1.5rem 1rem 3.5rem; }
+  .software-detail { padding: 0.75rem; border-radius: var(--radius); }
+  .software-detail-body { padding: 0.5rem 0.25rem 0.25rem; }
+  .software-detail-cover { min-height: 180px; }
+  .software-detail-icon { width: 112px; height: 112px; font-size: 3.25rem; }
+}

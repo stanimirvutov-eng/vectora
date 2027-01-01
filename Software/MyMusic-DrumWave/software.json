@@ -1,0 +1,21 @@
+{
+  "title": "MyMusic · DrumWave",
+  "titleEn": "MyMusic · DrumWave",
+  "tag": "Аудио към MIDI",
+  "tagEn": "Audio to MIDI",
+  "subtitle": "Превръща аудио в MIDI барабанен файл",
+  "subtitleEn": "Converts audio into a drum MIDI file",
+  "description": "Превръща WAV или MP3 във MIDI барабанен файл. Открива кик, снеър и хай-хет и показва вълната, темпото и ударите.",
+  "descriptionEn": "Converts WAV or MP3 audio into a drum MIDI file. Detects kick, snare and hi-hat and shows the waveform, tempo and hits.",
+  "author": "Stanimir Vutov",
+  "email": "Stenly_W@abv.bg",
+  "website": "VECTORA — https://stanimirvutov-eng.github.io/vectora/index.html",
+  "version": "v1.1.0",
+  "platform": "Windows 10/11 (x64)",
+  "license": "Безплатно",
+  "licenseEn": "Free",
+  "exe": "DrumWave.exe",
+  "preview": "images/software/drumwave-ui.png",
+  "features": ["Зареждане на WAV и MP3", "Откриване на кик, снеър и хай-хет", "Вълнова форма и времева линия", "Темпо и анализ", "Експорт на General MIDI канал 10", "Локална обработка"],
+  "featuresEn": ["Load WAV and MP3", "Detect kick, snare and hi-hat", "Waveform and timeline", "Tempo and analysis", "Export General MIDI channel 10", "Local processing"]
+}
