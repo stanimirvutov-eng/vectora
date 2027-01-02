@@ -18,7 +18,7 @@
       gallery: { title: 'Галерия', intro: 'Снимки от реализирани проекти – JBC T245 и Home Clock.', filtersAria: 'Филтър на галерията', filterAll: 'Всички', filterJbc: 'JBC T245', filterClock: 'Home Clock', projectName: 'JBC T245', projectClock: 'Home Clock', project: 'Проект', prev: 'Предишна снимка', next: 'Следваща снимка', noPhotos: 'Няма снимки в тази категория.' },
       blog: { title: 'Блог', intro: 'Последни публикации и мисли.', readMore: 'Прочети повече', date: 'Дата', category: 'Категория', noPosts: 'Все още няма публикации.' },
       contact: { title: 'Контакти', intro: 'Свържете се с мен по удобен за вас начин.', nameLabelInfo: 'Име:', nameValue: 'Станимир Вутов', emailLabel: 'Имейл:', phoneLabel: 'Телефон:', addressLabel: 'Адрес:', address: 'София, България', nameLabel: 'Име', emailFieldLabel: 'Имейл', messageLabel: 'Съобщение', submit: 'Изпрати' },
-      footer: { copyright: '© 2026 Станимир Вутов. Всички права запазени. · VECTORA v1.6.3' },
+      footer: { copyright: '© 2026 Станимир Вутов. Всички права запазени. · VECTORA v1.7.0' },
       aria: { menu: 'Меню', close: 'Затвори', backToTop: 'Към началото' },
       youtube: { title: 'YouTube', channelTitle: 'Каналът ми', subscribe: 'Абонирай се', openChannel: 'Всички клипове →', empty: 'Няма заредени клипове.', toggleAria: 'Покажи или скрий клиповете от YouTube', watchAria: 'Гледай в YouTube' },
       formAlert: 'Формата е пример. За реално изпращане добавете backend или услуга като Formspree.',
@@ -121,7 +121,7 @@
       gallery: { title: 'Gallery', intro: 'Photos from completed projects – JBC T245 and Home Clock.', filtersAria: 'Gallery filter', filterAll: 'All', filterJbc: 'JBC T245', filterClock: 'Home Clock', projectName: 'JBC T245', projectClock: 'Home Clock', project: 'Project', prev: 'Previous photo', next: 'Next photo', noPhotos: 'No photos in this category.' },
       blog: { title: 'Blog', intro: 'Latest posts and thoughts.', readMore: 'Read more', date: 'Date', category: 'Category', noPosts: 'No posts yet.' },
       contact: { title: 'Contact', intro: 'Get in touch in any way that suits you.', nameLabelInfo: 'Name:', nameValue: 'Stanimir Vutov', emailLabel: 'Email:', phoneLabel: 'Phone:', addressLabel: 'Address:', address: 'Sofia, Bulgaria', nameLabel: 'Name', emailFieldLabel: 'Email', messageLabel: 'Message', submit: 'Send' },
-      footer: { copyright: '© 2026 Stanimir Vutov. All rights reserved. · VECTORA v1.6.3' },
+      footer: { copyright: '© 2026 Stanimir Vutov. All rights reserved. · VECTORA v1.7.0' },
       aria: { menu: 'Menu', close: 'Close', backToTop: 'Back to top' },
       youtube: { title: 'YouTube', channelTitle: 'My channel', subscribe: 'Subscribe', openChannel: 'All videos →', empty: 'No videos loaded.', toggleAria: 'Show or hide YouTube videos', watchAria: 'Watch on YouTube' },
       formAlert: 'This form is a demo. For real submission add a backend or a service like Formspree.',
@@ -1056,7 +1056,10 @@
     { id: 'iphpJdCuN4A', title: 'LES PAUL guitar BUILDING', url: 'https://www.youtube.com/watch?v=iphpJdCuN4A', thumb: 'https://i.ytimg.com/vi/iphpJdCuN4A/hqdefault.jpg' },
     { id: 'cRrR2oaJlw0', title: 'SCULPFUN S9 Setup', url: 'https://www.youtube.com/watch?v=cRrR2oaJlw0', thumb: 'https://i.ytimg.com/vi/cRrR2oaJlw0/hqdefault.jpg' }
   ];
-  var YOUTUBE_VIDEOS = YOUTUBE_FALLBACK;
+  var YOUTUBE_STATIC_FEED = (window.VECTORA_YOUTUBE_FEED && Array.isArray(window.VECTORA_YOUTUBE_FEED.videos) && window.VECTORA_YOUTUBE_FEED.videos.length)
+    ? window.VECTORA_YOUTUBE_FEED.videos
+    : null;
+  var YOUTUBE_VIDEOS = YOUTUBE_STATIC_FEED || YOUTUBE_FALLBACK;
   var ytRail = document.getElementById('yt-rail');
   var ytRailList = document.getElementById('yt-rail-list');
   var ytRailEmpty = document.getElementById('yt-rail-empty');
@@ -1151,6 +1154,7 @@
 
   function loadYouTubeFeed() {
     if (!ytRailList || typeof fetch !== 'function') return;
+    if (!/^https?:$/.test(window.location.protocol) || /\.github\.io$/i.test(window.location.hostname)) return;
     fetch('youtube-feed.php', { headers: { 'Accept': 'application/json' } })
       .then(function (res) { return res.ok ? res.json() : null; })
       .then(function (data) {
