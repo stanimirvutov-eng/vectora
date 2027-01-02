@@ -5,17 +5,17 @@
   "tagEn": "Chords and tablatures",
   "subtitle": "Песенник, акорди и китарни таблатури",
   "subtitleEn": "Songbook, chords and guitar tablatures",
-  "description": "Самостоятелно приложение за Windows за песни с акорди, китарни таблатури, предпечатен преглед и печат.",
-  "descriptionEn": "A standalone Windows app for songs with chords, guitar tablatures, print preview and printing.",
+  "description": "Самостоятелно приложение за Windows за песни с акорди, китарни таблатури, предпечатен преглед и печат. Безплатната версия е до 3 песни и 3 таблатури; офлайн лицензът отключва неограничен достъп.",
+  "descriptionEn": "A standalone Windows app for songs with chords, guitar tablatures, print preview and printing. The free version allows up to 3 songs and 3 tablatures; an offline license unlocks unlimited use.",
   "author": "Stanimir Vutov",
   "email": "Stenly_W@abv.bg",
   "website": "VECTORA — https://stanimirvutov-eng.github.io/vectora/index.html",
-  "version": "v1.4.0",
+  "version": "v1.5.0",
   "platform": "Windows 10/11 (x64)",
   "license": "Безплатно",
   "licenseEn": "Free",
   "exe": "MySongs.exe",
   "preview": "Preview/main.png",
-  "features": ["Акорди над текстови редове", "Китарни таблатури", "Импорт TXT, PDF и Guitar Pro", "Предпечатен преглед и печат", "Автоматичен локален запис", "Български и английски интерфейс"],
-  "featuresEn": ["Chords above text lines", "Guitar tablatures", "TXT, PDF and Guitar Pro import", "Print preview and printing", "Automatic local saving", "Bulgarian and English interface"]
+  "features": ["Акорди над текстови редове", "Китарни таблатури", "Импорт TXT, PDF и Guitar Pro", "Предпечатен преглед и печат", "Автоматичен локален запис", "Офлайн лиценз с цифров подпис", "Безплатна версия до 3 песни и 3 таблатури"],
+  "featuresEn": ["Chords above text lines", "Guitar tablatures", "TXT, PDF and Guitar Pro import", "Print preview and printing", "Automatic local saving", "Offline digitally signed license", "Free version up to 3 songs and 3 tablatures"]
 }
