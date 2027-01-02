@@ -128,8 +128,8 @@
     {
       "id": "MySecret",
       "folder": "MySecret",
-      "title": "MySecret",
-      "titleEn": "MySecret",
+      "title": "My Secret",
+      "titleEn": "My Secret",
       "tag": "Личен трезор",
       "tagEn": "Personal vault",
       "subtitle": "Мениджър за лични данни и защитени бележки",
@@ -169,8 +169,8 @@
     {
       "id": "MySongs",
       "folder": "MySongs",
-      "title": "MySongs",
-      "titleEn": "MySongs",
+      "title": "My Songs",
+      "titleEn": "My Songs",
       "tag": "Акорди и таблатури",
       "tagEn": "Chords and tablatures",
       "subtitle": "Песенник, акорди и китарни таблатури",

@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=v1.6.3">
 </head>
 <body class="has-yt-rail">
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -44,12 +44,11 @@
   <main>
     <section id="начало" class="hero">
       <div class="hero-content">
-        <p class="hero-greeting" data-i18n="hero.greeting">Здравейте, аз съм</p>
-        <h1 class="hero-title" data-i18n="hero.title">Станимир Вутов</h1>
         <p class="hero-subtitle" data-i18n="hero.subtitle">Музика за вдъхновение, програмиране за творчество и хардуер за експерименти. Три свята, които съчетават логика, технологии и креативност.</p>
         <div class="hero-actions">
           <a href="#контакти" class="btn btn-primary" data-i18n="hero.cta">Свържете се с мен</a>
           <a href="projects.html" class="btn btn-ghost" data-i18n="hero.projectsCta">Вижте проектите</a>
+          <a href="software.html" class="btn btn-ghost" data-i18n="hero.softwareCta">Вижте софтуера</a>
         </div>
       </div>
       <div class="hero-visual">
@@ -106,6 +105,7 @@
         <p class="section-intro" data-i18n="contact.intro">Свържете се с мен по удобен за вас начин.</p>
         <div class="contact-grid">
           <div class="contact-info">
+            <p><strong data-i18n="contact.nameLabelInfo">Име:</strong> <span data-i18n="contact.nameValue">Станимир Вутов</span></p>
             <p><strong data-i18n="contact.emailLabel">Имейл:</strong> <a href="mailto:stenly_w@abv.bg">stenly_w@abv.bg</a></p>
             <p><strong data-i18n="contact.phoneLabel">Телефон:</strong> <a href="tel:+359887802852">+359887802852</a></p>
             <p><strong data-i18n="contact.addressLabel">Адрес:</strong> <span data-i18n="contact.address">София, България</span></p>
@@ -137,7 +137,7 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-content">
-        <p data-i18n="footer.copyright">© 2026 Станимир Вутов. Всички права запазени. · VECTORA v1.5.1</p>
+        <p data-i18n="footer.copyright">© 2026 Станимир Вутов. Всички права запазени. · VECTORA v1.6.3</p>
         <div class="visitor-counter footer-counter">
           <span class="counter-label" data-i18n="hero.visitors">Посетители:</span>
           <span class="counter-number" id="visitor-count">0</span>
@@ -148,6 +148,6 @@
 
   <button type="button" class="back-to-top" id="back-to-top" aria-label="Към началото" data-i18n-aria="aria.backToTop" title="Към началото">↑</button>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=v1.6.3"></script>
 </body>
 </html>

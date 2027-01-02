@@ -1,0 +1,14 @@
+{
+  "title": "Fender Guitar",
+  "titleEn": "Fender Guitar",
+  "description": "Възстановяване на стара китара Fender style с подмяна на прагчета и електроника.",
+  "descriptionEn": "Restoring an old Fender-style guitar with new frets and electronics replacement.",
+  "author": "Stanimir Vutov",
+  "email": "Stenly_W@abv.bg",
+  "website": "VECTORA — https://stanimirvutov-eng.github.io/vectora/index.html",
+  "version": "v1.1.0",
+  "date": "2026",
+  "tags": ["Електроника", "Запояване", "Хардуер"],
+  "tagsEn": ["Electronics", "Soldering", "Hardware"],
+  "links": []
+}

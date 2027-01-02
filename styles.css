@@ -255,7 +255,10 @@ body {
   align-items: center;
   padding: 6rem 1.5rem 4rem;
   position: relative;
-  background: radial-gradient(ellipse at left, rgba(59, 130, 246, 0.15) 0%, transparent 50%),
+  background:
+              linear-gradient(90deg, rgba(10, 10, 15, 0.68) 0%, rgba(10, 10, 15, 0.18) 58%, rgba(10, 10, 15, 0.42) 100%),
+              url('Designer.png') center right / cover no-repeat,
+              radial-gradient(ellipse at left, rgba(59, 130, 246, 0.15) 0%, transparent 50%),
               radial-gradient(ellipse at right, rgba(139, 92, 246, 0.15) 0%, transparent 50%);
   overflow: hidden;
 }
@@ -307,6 +310,19 @@ body {
   margin: 0 0 1.5rem;
   line-height: 1.65;
   max-width: 500px;
+}
+
+.hero-subtitle {
+  position: absolute;
+  left: clamp(1.5rem, 2vw, 2.5rem);
+  bottom: 8.5rem;
+  z-index: 4;
+  max-width: 520px;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  backdrop-filter: none;
 }
 
 .hero-stats {
@@ -1698,6 +1714,10 @@ body {
 }
 
 .hero-actions {
+  position: absolute;
+  left: clamp(1.5rem, 2vw, 2.5rem);
+  bottom: 3.5rem;
+  z-index: 5;
   display: flex;
   flex-wrap: wrap;
   gap: 0.85rem;
@@ -2318,7 +2338,7 @@ img, svg, video { max-width: 100%; }
 
 .logo {
   font-family: 'Space Grotesk', 'DM Sans', sans-serif;
-  font-size: 1.45rem;
+  font-size: 1.75rem;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -2608,7 +2628,7 @@ img, svg, video { max-width: 100%; }
 
 @media (max-width: 600px) {
   .nav { padding: 0.85rem 1rem; }
-  .logo { font-size: 1.2rem; letter-spacing: 0.12em; }
+  .logo { font-size: 1.42rem; letter-spacing: 0.14em; }
 
   .nav-links {
     width: min(86vw, 320px);
@@ -2641,8 +2661,17 @@ img, svg, video { max-width: 100%; }
   }
 
   .hero-title { font-size: clamp(2.15rem, 11vw, 3rem); }
-  .hero-subtitle { font-size: 1.02rem; }
-  .hero-actions { gap: 0.65rem; }
+  .hero-subtitle {
+    position: static;
+    max-width: 100%;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    border-left: 0;
+    background: none;
+    backdrop-filter: none;
+    font-size: 1.02rem;
+  }
+  .hero-actions { position: static; gap: 0.65rem; }
   .hero-actions .btn,
   .hero-actions .btn-ghost { padding: 0.8rem 1rem; width: 100%; }
 

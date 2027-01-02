@@ -1,8 +1,8 @@
 {
   "title": "JBC T245",
   "titleEn": "JBC T245",
-  "description": "Проект около дръжката за запояване JBC T245 — сглобка, свързване, диагностика и тестове.",
-  "descriptionEn": "A project around the JBC T245 soldering handle — assembly, wiring, diagnostics and testing.",
+  "description": "Проект станция за запояване JBC T245. Използва се оригинална дръжка за JBC T245.",
+  "descriptionEn": "JBC T245 soldering station project. An original JBC T245 handle is used.",
   "author": "Stanimir Vutov",
   "email": "Stenly_W@abv.bg",
   "website": "VECTORA — https://stanimirvutov-eng.github.io/vectora/index.html",
